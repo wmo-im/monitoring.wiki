@@ -24,6 +24,8 @@ The monitoring should display the amount of metadata with a given KPI with the a
 ## Pilot
 ### WDQMS
 
+## KPI
+
 ## Updates to the Documents
 ### Retire Manual on the GTS Chapter XYZ
 ### Delete Manual on WIS Section VIII
