@@ -1,8 +1,10 @@
 # New WIS Monitoring
 ## Introduction
+* Situation now and then
 * Legacy Monitoring is old
 * Statistics difficult to maintain
 * New [requirements](requirements)
+* Roadmap: Legacy -> Requirements -> Pilot (WDQMS) -> Future
 
 ## Requirements for the new Monitoring
 ### Data availability
@@ -19,6 +21,7 @@ The monitoring should display the amount of metadata with a given KPI with the a
 
 ### Monitor Metadata Version Updates
 ### WIS2.0 Project Monitoring
+* Timeline to WIS2
 ### WIGOS
 
 ## Pilot
@@ -27,7 +30,8 @@ The monitoring should display the amount of metadata with a given KPI with the a
 ## KPI
 
 ## Updates to the Documents
-### Retire Manual on the GTS Chapter XYZ
-### Delete Manual on WIS Section VIII
-### Add to the Manual on WIS new Section VIII
-### Update the Guide to WIS Section XYZ
+### Retire Manual on the GTS Attachment I-5
+INFCOM is asked to propose to EC the retirement of Manual on the GTS (WMO-No. 386) Attachment I-5 and subsequently to stop the legacy GTS monitoring including SAM, IWM, SMM by dd.mm.20yy. Monitoring should be carried out as described in the following sections and be further evolved by follow-up on the requirements developed by TT-WISMON
+### Replace in the Guide to the WMO Information System (WMO-Nr. 1061) (https://library.wmo.int/doc_num.php?explnum_id=10257) Part VIII with the following
+
+### Update to the Manual on WIS (WMO-No. 1060) (https://library.wmo.int/doc_num.php?explnum_id=10141)
