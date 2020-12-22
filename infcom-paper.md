@@ -1,12 +1,19 @@
 # New WIS Monitoring
 ## Introduction
 * Situation now and then
-* Legacy Monitoring is old
-* Statistics difficult to maintain
-* New [requirements](requirements)
-* Roadmap: Legacy -> Requirements -> Pilot (WDQMS) -> Future
+TT-Monitoring is tasked with developing new monitoring regulations and tools for the WIS2 / WIGOS -Era and to replace legacy GTS Monitoring. The GTS monitoring was developed to ensure the availability of data. However this has been largely unchanged for the time GTS existed. Even with the introduction of WIS, WIS monitoring largerly focused on the WIS services and the availability of GISCs and didn't revise the data availability.
+
+Legacy GTS monitoring however is missing large parts of todays data exchange. It is restricted to bulletins on the GTS, it is restricted to RBSN stations. Statistics are difficult to generate for most of the NMCs. And so forth. 
+Also there is currently no monitoring to keep track of the new major developments like evolution of WIS, WIGOS and Metadata.
+
+TT-Monitoring seeks to review the different available monitoring tools, gather new requirements, complement the existing monitoring with new tools and can be seen as the evolution of the monitoring parallel to the evolution of WIS.
+
+In this paper we sketch the new monitoring and the roadmap starting from the legacy monitoring, the current state of requirements, the implementation of a prototype and the future picture. Additionally we propose changes to the relevant manuals.
+Further more INFCOM is asked to propose the roadmap and the changes to the manuals to EC for approval. 
 
 ## Requirements for the new Monitoring
+* New [requirements](requirements)
+
 ### Data availability
 ### Data receiption
 ### Metadata completeness
