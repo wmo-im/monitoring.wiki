@@ -1,6 +1,5 @@
 # New WIS Monitoring
 ## Introduction
-* Situation now and then
 TT-Monitoring is tasked with developing new monitoring regulations and tools for the WIS2 / WIGOS -Era and to replace legacy GTS Monitoring. The GTS monitoring was developed to ensure the availability of data. However this has been largely unchanged for the time GTS existed. Even with the introduction of WIS, WIS monitoring largerly focused on the WIS services and the availability of GISCs and didn't revise the data availability.
 
 Legacy GTS monitoring however is missing large parts of todays data exchange. It is restricted to bulletins on the GTS, it is restricted to RBSN stations. Statistics are difficult to generate for most of the NMCs. And so forth. 
