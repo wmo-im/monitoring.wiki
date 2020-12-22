@@ -30,16 +30,26 @@ The quality of metadata is a meassurement for the usefullness of the metadata. C
 The monitoring should display the amount of metadata with a given KPI with the aim to increase the KPI for all metadata. This can be achieved by checking all metadata on the catalogue against the KPI and displaying the percentage of metadata with KPI higher then XXXX percent.
 
 ### Monitor Metadata Version Updates
+A different aspect of metadata monitoring is the introduction of new versions of the WMO Core Profile. Currently version 1.1, 1.2 and 1.3 are in use. The monitoring should be able to assess how new versions are introduced and follow-up on the progress. This is essential for the progress with WIS 2.0 as the new system will introduce service metadata and the possibility to announce topics for Pub/Sub.
+
 ### WIS2.0 Project Monitoring
-* Timeline to WIS2
+Given the project timeline from TT-eWIS it is importand to monitor progress and project state along with possible escalation strategies in order to make sure the goals are reached on time.
+
 ### WIGOS
+WIGOS station identifieres are transmitted already on the network. The monitor should also be able to accompany the transition from traditional station identifiers to WIGOS. 
 
 ## KPI
+* Here be a description of the KPIs
+* Here also be a note on how KPIs can be used when editing / adding / providing metadata
 
 ## Pilot
 To implement all the different requirements pictured out in this document needs time and evolution. However it is important to discontinue the legacy GTS monitoring for the reasons described above. Thus, a first step will be the implementation of a monitoring pilot which can cover the most important functions of the legacy GTS monitor and which can later be extended as further requirements are implemented. As a starting point for this Pilot TT-Monitoring recommends the WDQMS, which has already proven valuable in discovering data gaps during the COVID-19 pandemic.
 ### WDQMS
+The current WDQMS system gets input from the analysis of four different centers (ECMWF, NOAA, JMA and DWD namely). It displays the difference in the received data against the obersavtional schedule listed in OSCAR.
+* Can someone please give more details on the current WDQMS
 
+The WDQMS is able to produce different reports such as missing Synops and Upper-Air data during the COVID-19 pandemic which are used to address issues with NMCs. As a pilot for the replacement of the legacy monitoring the WDQMS needs to be extended. One addition is the processing of raw data (as opposed to the analysis data). That is, centers contributing to the WDQMS should transmit the data they receive in addition to the data they use in their NWP.
+Another addition has to be an increase in contributing centers. As stated above it is important to involve different centers which are representative for a certain region. Currently, only large NMCs with good networking infrastructure on the MTN provide data to the WDQMS.
 
 ## Updates to the Documents
 ### Retire Manual on the GTS Attachment I-5
