@@ -54,6 +54,30 @@ Another addition has to be an increase in contributing centers. As stated above 
 ## Updates to the Documents
 ### Retire Manual on the GTS Attachment I-5
 INFCOM is asked to propose to EC the retirement of Manual on the GTS (WMO-No. 386) Attachment I-5 and subsequently to stop the legacy GTS monitoring including SAM, IWM, SMM by dd.mm.20yy. Monitoring should be carried out as described in the following sections and be further evolved by follow-up on the requirements developed by TT-WISMON
+
 ### Replace in the Guide to the WMO Information System (WMO-Nr. 1061) (https://library.wmo.int/doc_num.php?explnum_id=10257) Part VIII with the following
+
+8.1 Monitoring of WIS is intended to improve the exchange of information by WMO Programmes. This is divided in two parts:
+* Ensure, that the services of the WIS centers are available and operate as expected (functional requirement)
+* Ensure, that data for global exchange is accessible and usable for all WMO programmes as needed
+
+The first requirement is fullfilled by the operation of two WIS Common Dashboards (WCD) which is constantly monitored by the GISC Watch Procedures. The second requirement is fullfilled by the operation of a WIS Monitoring Center and a WIGOS Data Quality Management System.
+
+8.2 WIS Common Dashboard
+
+8.3 GISC Watch Procedures
+GISCs shall collaboratively deliver the “GISC Watch” operational monitoring of WIS  as described in the Annex to this paragraph in Appendix D.
+
+8.4 WIS Monitoring Center
+Compares the information available at WIS centres with the information that should be available according to the schedule of observations listed in OSCAR. 
+
+8.5 Escalation strategies
+WIS Ticket System
+
+8.6 Information to support the network and quantitative monitoring of WIS shall be exchanged depending on the nature of the data. 
+* For the WIS Common Dashboard information shall be exchanged using files in JSON format as specified at https://wis.wmo.int/WIS-Monitor-JSON. All GISCs shall provide the files.
+* For the WIS Monitoring Centers information shall be exchanged in two formats
+** Unmodified in the format as it is received
+** HERE BE THE FORMAT OF ASSIMILATION DATA TRASMITTED TO WDQMS
 
 ### Update to the Manual on WIS (WMO-No. 1060) (https://library.wmo.int/doc_num.php?explnum_id=10141)
