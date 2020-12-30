@@ -10,6 +10,8 @@ TT-Monitoring seeks to review the different available monitoring tools like WISM
 In this paper we sketch the new monitoring and the roadmap starting from the legacy monitoring, the current state of requirements, the implementation of a prototype and the future picture. Additionally we propose changes to the relevant manuals.
 Further more INFCOM is asked to propose the roadmap and the changes to the manuals to EC for approval. 
 
+We propose to extend the WDQMS (WIGOS Data Quality Monitoring System) and the WCD (WIS Common Dashboards) to fullfill the new requirements sketched out in this paper.
+
 ## Requirements for the new Monitoring
 * New [requirements](requirements)
 
@@ -43,13 +45,21 @@ WIGOS station identifieres are transmitted already on the network. The monitor s
 * Here also be a note on how KPIs can be used when editing / adding / providing metadata
 
 ## Pilot
-To implement all the different requirements pictured out in this document needs time and evolution. However it is important to discontinue the legacy GTS monitoring for the reasons described above. Thus, a first step will be the implementation of a monitoring pilot which can cover the most important functions of the legacy GTS monitor and which can later be extended as further requirements are implemented. As a starting point for this Pilot TT-Monitoring recommends the WDQMS, which has already proven valuable in discovering data gaps during the COVID-19 pandemic.
+To implement all the different requirements pictured out in this document needs time and evolution. However it is important to discontinue the legacy GTS monitoring for the reasons described above. Thus, a first step will be the implementation of a monitoring pilot which can cover the most important functions of the legacy GTS monitor and which can later be extended as further requirements are implemented. As a starting point for this Pilot TT-Monitoring recommends the WDQMS, which has already proven valuable in discovering data gaps during the COVID-19 pandemic in WIS. Additionally the WDQMS already fullfills the monitoring requirements from the WMO Integrated Global Observing System which is strongly related to the monitoring of Data Availability and Data Receiption as described above.
 ### WDQMS
-The current WDQMS system gets input from the analysis of four different centers (ECMWF, NOAA, JMA and DWD namely). It displays the difference in the received data against the obersavtional schedule listed in OSCAR.
+The WDQMS is described in  Attachment 2.4 of the Manual on the WMO Integrated Global Observing System (WMO No. 1160) (https://library.wmo.int/doc_num.php?explnum_id=10145) 
+The current WDQMS system gets input from the assimilation of four different centers (ECMWF, NOAA, JMA and DWD namely). It displays the difference in the received data against the obersavtional schedule listed in OSCAR.
 * Can someone please give more details on the current WDQMS
 
 The WDQMS is able to produce different reports such as missing Synops and Upper-Air data during the COVID-19 pandemic which are used to address issues with NMCs. As a pilot for the replacement of the legacy monitoring the WDQMS needs to be extended. One addition is the processing of raw data (as opposed to the analysis data). That is, centers contributing to the WDQMS should transmit the data they receive in addition to the data they use in their NWP.
-Another addition has to be an increase in contributing centers. As stated above it is important to involve different centers which are representative for a certain region. Currently, only large NMCs with good networking infrastructure on the MTN provide data to the WDQMS.
+Another addition has to be an increase in contributing centers. As stated above it is important to involve different centers which are representative for a certain region. Currently, only large NMCs with good networking infrastructure on the MTN provide data to the WDQMS. In order to fullfill the requirements described in this paper, the WDQMS needs to be extended by the following as a first step
+* Add raw data feeds in addtiion to the assimilated data
+* Add more contributing centers to have a representative covering
+* Issue reports for specific observations like
+  * Antarctic Stations
+  * Typhoon Warnings
+  * IAEA Warnings
+  * RBSN stations only
 
 ## Updates to the Documents
 ### Retire Manual on the GTS Attachment I-5
@@ -77,7 +87,5 @@ WIS Ticket System
 8.6 Information to support the network and quantitative monitoring of WIS shall be exchanged depending on the nature of the data. 
 * For the WIS Common Dashboard information shall be exchanged using files in JSON format as specified at https://wis.wmo.int/WIS-Monitor-JSON. All GISCs shall provide the files.
 * For the WIS Monitoring Centers information shall be exchanged in two formats
-** Unmodified in the format as it is received
-** HERE BE THE FORMAT OF ASSIMILATION DATA TRASMITTED TO WDQMS
-
-### Update to the Manual on WIS (WMO-No. 1060) (https://library.wmo.int/doc_num.php?explnum_id=10141)
+  * Unmodified in the format as it is received
+  * HERE BE THE FORMAT OF ASSIMILATION DATA TRASMITTED TO WDQMS
