@@ -1,5 +1,7 @@
 Welcome to the monitoring wiki!
 
-First task is to replace the legacy GTS Monitoring. The team needs to collect the [requirements](requirements) for the new monitoring.
+List of sensor centers [sc](sc)
 
-Second, we need to prepare a paper for [infcom](infcom-paper) sketching the actions and updates to the manuals including the KPIs and WIS2
+Procedures for data transfer (tbd)
+
+
