@@ -20,7 +20,7 @@ Tuesday, 16 March 2021
 1. Tools for the Teams
     * Enrico presented Confluence as a new option for collaboration
     * Especially the Confluence feature of action lists was pointed out
-    * The group discussed which tools and how to use. It was agreed, that issues and related material is kept in github, whereas WMO Secretariat decides wether minutes will be held in Confluence or github (Addendum: The minutes will be held in the github wiki)
+    * The group discussed which tools and how to use. It was agreed, that issues and related material is kept in github, whereas WMO Secretariat decides whether minutes will be held in Confluence or github (Addendum: The minutes will be held in the github wiki)
 
 2. Requirements for WIS monitoring
     * The group discussed the collected requirements
