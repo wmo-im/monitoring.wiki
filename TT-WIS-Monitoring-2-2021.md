@@ -5,8 +5,8 @@ Tuesday, 16 March 2021
 * Kai Thorsten Wirt (lead)
 * Cristiano Zanna (ECMWF)
 * Egawa Takumu (JMA)
-* Enrico Fucile (WMO)
 * Li Xiang (CMA)
+* Enrico Fucile (WMO)
 * Timo Pröscholdt (WMO)
 
 
