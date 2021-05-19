@@ -18,5 +18,5 @@ TT-WIS Monitoring is responsible for the replacement of the legacy World Weather
 |Mr Kai Thorsten WIRT (Lead)|DWD|[@ kaiwirt](https://github.com/kaiwirt)
 |Mr Cristiano ZANNA |ECMWF|[@czanna ](https://github.com/czanna)
 |Mr Takumu EGAWA|JMA|[@EgawaTakumu](https://github.com/EgawaTakumu)
-|Ms Xiang LI|CMA|[lixiang@cma.gov.cn](mailto:lixiang@cma.gov.cn) 
+|Ms Xiang LI|CMA| 
 |Mr Timo Pröscholdt|WMO Secretariat|[@kurt-hectic](https://github.com/orgs/wmo-im/people/kurt-hectic)
