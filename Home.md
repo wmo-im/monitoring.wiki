@@ -15,7 +15,7 @@ TT-WIS Monitoring is responsible for the replacement of the legacy World Weather
 
 |Name | Agency | GitHub handle |
 |---|---|---|
-|Mr Kai Thorsten WIRT (Lead)|DWD|[@ kaiwirt](https://github.com/kaiwirt)
+|Mr Kai Thorsten WIRT (Lead)|DWD|[@kaiwirt](https://github.com/kaiwirt)
 |Mr Cristiano ZANNA |ECMWF|[@czanna ](https://github.com/czanna)
 |Mr Takumu EGAWA|JMA|[@EgawaTakumu](https://github.com/EgawaTakumu)
 |Ms Xiang LI|CMA| 
