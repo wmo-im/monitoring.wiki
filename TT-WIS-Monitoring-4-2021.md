@@ -2,7 +2,7 @@
 Thursday, 8 July 2021
 
 ## Participants
-* Kai Thorsten Wirt (lead)
+* Kai-Thorsten Wirt (lead)
 * Cristiano Zanna (ECMWF)
 * Egawa Takumu (JMA)
 * Enrico Fucile (WMO)
