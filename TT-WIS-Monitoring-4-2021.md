@@ -5,6 +5,7 @@ Thursday, 8 July 2021
 * Kai-Thorsten Wirt (lead)
 * Cristiano Zanna (ECMWF)
 * Egawa Takumu (JMA)
+* Li Xiang (CMA)
 * Enrico Fucile (WMO)
 * Timo Pröscholdt (WMO)
 
